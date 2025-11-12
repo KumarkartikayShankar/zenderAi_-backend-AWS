@@ -1,0 +1,31 @@
+# serverless.yml
+# This file defines your cloud infrastructure.
+service: ai-student-tutor-prod
+
+frameworkVersion: "3"
+
+provider:
+  name: aws
+  region: ap-south-1
+  iam:
+    role:
+      statements:
+        - Effect: "Allow"
+          Action:
+            - "dynamodb:PutItem"
+            - "dynamodb:GetItem"
+            - "dynamodb:UpdateItem"
+            - "dynamodb:DeleteItem"
+          Resource: "arn:aws:dynamodb:${aws:region}:${aws:accountId}:table/ai-student-tutor-sessions"
+
+functions:
+  main:
+    image:
+      name: ai-student-tutor
+    memorySize: 3072
+    timeout: 60
+    environment:
+        DYNAMODB_TABLE: ai-student-tutor-sessions
+        AWS_REGION: ${aws:region}
+    events:
+      - httpApi: '*'

@@ -1,0 +1,104 @@
+question,expected,generated,similarity,latency
+What are the fundamental rights under the Indian Constitution?,"The Indian Constitution guarantees fundamental rights such as equality before law, freedom of speech, freedom of religion, and right to constitutional remedies.","The fundamental rights under the Indian Constitution are enshrined in Part III (Articles 12 to 35). These rights are essential for the development of individuals and protect citizens from the arbitrary actions of the state. Here are the key fundamental rights:
+
+1. **Right to Equality (Articles 14-18):** 
+   - Article 14: Equality before law and equal protection of laws.
+   - Article 15: Prohibition of discrimination on grounds of religion, race, caste, sex, or place of birth.
+   - Article 16: Equality of opportunity in matters of public employment.
+   - Article 17: Abolition of ""Untouchability"".
+   - Article 18: Abolition of titles, except military and academic distinctions.
+
+2. **Right to Freedom (Articles 19-22):**
+   - Article 19: Protection of certain rights regarding freedom of speech, etc.
+   - Article 20: Protection in respect of conviction for offenses.
+   - Article 21: Protection of life and personal liberty.
+   - Article 21A: Right to education.
+   - Article 22: Protection against arrest and detention in certain cases.
+
+3. **Right against Exploitation (Articles 23-24):**
+   - Article 23: Prohibition of traffic in human beings and forced labor.
+   - Article 24: Prohibition of employment of children in factories and hazardous employment.
+
+4. **Right to Freedom of Religion (Articles 25-28):**
+   - Article 25: Freedom of conscience and free profession, practice, and propagation of religion.
+   - Article 26: Freedom to manage religious affairs.
+   - Article 27: Freedom from payment of taxes for promotion of any particular religion.
+   - Article 28: Freedom from attending religious instruction or worship in certain educational institutions.
+
+5. **Cultural and Educational Rights (Articles 29-30):**
+   - Article 29: Protection of interests of minorities.
+   - Article 30: Right of minorities to establish and administer educational institutions.
+
+6. **Right to Constitutional Remedies (Article 32):** 
+   - Provides the right to move the Supreme Court and High Courts for the enforcement of fundamental rights.
+
+These rights are justiciable, meaning individuals can approach the courts to seek a remedy if they believe their rights have been violated.",0.7995225191116333,15.95
+What is the preamble of the Indian Constitution?,"The preamble declares India as a sovereign, socialist, secular, democratic republic and aims to secure justice, liberty, equality, and fraternity for all citizens.","The Preamble of the Indian Constitution is an introductory statement that outlines the guiding principles and philosophy of the document. It reflects the aspirations and values that the Constitution aims to uphold. Here is the text of the Preamble:
+
+**""WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a [SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC] and to secure to all its citizens:**
+
+**JUSTICE, social, economic and political;**
+
+**LIBERTY of thought, expression, belief, faith and worship;**
+
+**EQUALITY of status and of opportunity;**
+
+**and to promote among them all**
+
+**FRATERNITY assuring the dignity of the individual and the unity and integrity of the Nation;**
+
+**IN OUR CONSTITUENT ASSEMBLY this twenty-sixth day of November, 1949, do HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION.""**
+
+This statement sets the tone for the entire Constitution and serves as a beacon guiding the interpretation and drafting of laws and policies in India.",0.7887909412384033,8.61
+Who is the guardian of the Indian Constitution?,"The Supreme Court of India is considered the guardian of the Constitution, ensuring that laws and executive actions comply with constitutional provisions.","The guardian of the Indian Constitution is the Supreme Court of India. It has the authority to interpret and uphold the Constitution, ensuring that laws and actions of the government comply with constitutional provisions. Through its power of judicial review, the Supreme Court acts as the protector and guardian of the Constitution, safeguarding the fundamental rights of citizens and maintaining the rule of law.",0.922674298286438,2.67
+What is the significance of Article 21 in the Indian Constitution?,Article 21 guarantees the right to life and personal liberty except according to procedure established by law.,"Article 21 of the Indian Constitution is one of the most significant provisions as it guarantees the fundamental right to life and personal liberty. The article states, ""No person shall be deprived of his life or personal liberty except according to procedure established by law."" This means that the protection of these rights is conditional on the due process of law.
+
+The significance of Article 21 extends beyond its basic wording due to its wide judicial interpretation. Over the years, the Supreme Court of India has expanded the scope of Article 21 to include a variety of rights that contribute to the dignity and quality of life. These include:
+
+1. **Right to Privacy**: Recognized as an intrinsic part of the right to life and personal liberty.
+2. **Right to Livelihood**: Essential for the enjoyment of life.
+3. **Right to Health and Medical Care**: Covers timely medical treatment in government hospitals.
+4. **Right to a Clean Environment**: Includes the right to pollution-free air and water.
+5. **Right to Education**: Initially recognized under Article 21 and later substantiated by Article 21A.
+
+By interpreting Article 21 in such a dynamic manner, the Indian judiciary has made it a cornerstone for the protection of fundamental human rights, ensuring that life under the law is not merely a basic or animal existence but encompasses a range of entitlements that make life meaningful and dignified.",0.6892855763435364,8.29
+What does Article 370 deal with?,Article 370 provided special autonomous status to the state of Jammu and Kashmir.,"Article 370 of the Indian Constitution granted special autonomy to the region of Jammu and Kashmir. Under this article, the state had its own constitution and considerable autonomy over its internal matters, while the Indian Parliament's legislative powers were limited to defense, foreign affairs, finance, and communications unless extended with the concurrence of the state government.
+
+However, on August 5, 2019, the President of India issued a constitutional order abrogating Article 370, which led to the revocation of Jammu and Kashmir's special status, effectively making it a Union Territory and bringing it fully under the control of the central government.",0.7991690039634705,3.36
+Who appoints the Chief Justice of India?,The President of India appoints the Chief Justice of India.,"The Chief Justice of India (CJI) is appointed by the President of India. Traditionally, the senior-most judge of the Supreme Court is appointed as the Chief Justice. This convention is generally followed to maintain the independence and integrity of the judiciary, although it is not mandated by the Constitution.
+
+If you have more questions about the Indian legal system or the Constitution, feel free to ask!",0.8145042657852173,3.16
+What is the purpose of the Directive Principles of State Policy?,The Directive Principles aim to guide the government in making policies to establish social and economic democracy.,"The Directive Principles of State Policy, enshrined in Part IV of the Indian Constitution, serve as guidelines for the Indian government to frame and implement policies that aim to create social and economic conditions under which citizens can lead a good life. These principles, though not justiciable (i.e., they cannot be enforced by courts), are considered fundamental in the governance of the country. Their purpose is to:
+
+1. **Promote Welfare**: Ensure the welfare of the people by securing and protecting a social order with justice—social, economic, and political.
+
+2. **Reduce Inequalities**: Minimize inequalities in income, status, facilities, and opportunities among individuals and groups.
+
+3. **Secure a Just Society**: Achieve a fair distribution of wealth, material resources, and opportunities, striving for a just society where the welfare of all citizens is prioritized.
+
+4. **Guide Legislative and Executive Policies**: Serve as a beacon for the government in the enactment of laws and policies, encouraging the advancement of economic democracy.
+
+5. **Support Rights and Freedoms**: Complement fundamental rights by ensuring socio-economic justice and thereby enriching the quality of life and the dignity of the individual.
+
+6. **Promote International Peace**: Encourage policies that foster international peace and security, maintaining just and honorable relations between nations.
+
+In summary, the Directive Principles are aimed at fostering a holistic development model that emphasizes human well-being, reducing inequality, and achieving comprehensive social justice.",0.6281358599662781,8.13
+What is the minimum age for contesting in Lok Sabha elections?,A person must be at least 25 years old to contest in the Lok Sabha elections.,"The minimum age for contesting in Lok Sabha elections is 25 years. According to Article 84 of the Indian Constitution, which outlines the qualifications for membership of Parliament, a person must be at least 25 years old to stand for election to the Lok Sabha, the lower house of Parliament.",0.8933078050613403,2.18
+Which Article deals with the amendment of the Constitution?,Article 368 of the Indian Constitution deals with the procedure for amendment of the Constitution.,"The Article that deals with the amendment of the Constitution of India is Article 368. This Article outlines the procedure through which the Constitution can be amended, allowing for changes to be made to its provisions. The amendment process can involve a simple majority, a special majority, or a special majority with the ratification by half of the state legislatures, depending on the nature of the amendment.",0.8442487716674805,2.6
+What is the importance of the 42nd Amendment Act of 1976?,"The 42nd Amendment is known as the Mini Constitution because it introduced significant changes, including adding the words socialist, secular, and integrity in the Preamble.","The 42nd Amendment Act of 1976 is often referred to as one of the most significant amendments in the history of the Indian Constitution. It is sometimes called the ""Mini-Constitution"" because of the extensive changes it introduced. Here are some of its important aspects:
+
+1. **Preamble:** The amendment altered the Preamble to the Constitution by adding the words ""Socialist"" and ""Secular,"" thus characterizing India as a ""Sovereign Socialist Secular Democratic Republic."" It also inserted the word ""integrity"" to emphasize national unity.
+
+2. **Directive Principles and Fundamental Duties:** The amendment gave precedence to the Directive Principles of State Policy over Fundamental Rights, stating that laws made to implement Directive Principles cannot be declared invalid on the grounds of contravening the Fundamental Rights. Additionally, it introduced Fundamental Duties for citizens (Article 51A).
+
+3. **Strengthening the Centre:** To reduce the autonomy of the states and strengthen the central government, it transferred five subjects from the State List to the Concurrent List.
+
+4. **Judiciary:** The amendment attempted to reduce the power of the judiciary by providing that any constitutional amendment could not be ""questioned in any court on any ground.""
+
+5. **Parliamentary Terms:** The normal term of Lok Sabha and State Legislative Assemblies was extended from five to six years.
+
+6. **President's Rule:** It provided clearer guidelines on how the President could impose President’s Rule in the states.
+
+7. **Emergency Provisions:** The 42nd Amendment made significant changes to the Emergency provisions (Part XVIII), elaborating on the situations in which emergency could be declared and intended to prevent misuse of power.
+
+Overall, the 42nd Amendment was an attempt by the government at the time to consolidate and centralize power. However, some of its provisions were later curtailed by subsequent amendments like the 44th Amendment in 1978, which sought to restore some of the checks and balances.",0.6515300273895264,9.78

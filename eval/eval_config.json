@@ -1,0 +1,17 @@
+{
+  "api_url": "https://h7b4srj2b3sqpb74s4mctzeh6m0vuiqo.lambda-url.ap-south-1.on.aws/student-assistant",
+  "test_cases": [
+    {
+      "question": "What are the fundamental rights under the Indian Constitution?",
+      "expected_answer": "There are six fundamental rights under the Indian Constitution such as Right to Equality, Right to Freedom, Right against Exploitation, Right to Freedom of Religion, Cultural and Educational Rights, and Right to Constitutional Remedies."
+    },
+    {
+      "question": "What is the preamble of the Indian Constitution?",
+      "expected_answer": "The preamble declares India as a sovereign, socialist, secular, democratic republic and aims to secure justice, liberty, equality, and fraternity to all its citizens."
+    },
+    {
+      "question": "Who is the guardian of the Indian Constitution?",
+      "expected_answer": "The Supreme Court of India is considered the guardian and interpreter of the Constitution."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "chatbot-backend",
+  "version": "1.0.0",
+  "description": "Serverless backend for the Python chatbot",
+  "devDependencies": {
+    "serverless": "^3.0.0",
+    "serverless-python-requirements": "^6.0.0"
+  }
+}

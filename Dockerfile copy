@@ -1,0 +1,40 @@
+# Lambda base image (Python 3.11)
+FROM public.ecr.aws/lambda/python:3.11
+
+# System libs for OpenCV/EasyOCR
+RUN yum -y install \
+    glib2 \
+    mesa-libGL \
+    libXrender \
+    libXext \
+    libSM \
+ && yum clean all && rm -rf /var/cache/yum
+
+# Code root for Lambda
+WORKDIR /var/task
+
+# Python deps first (cache)
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Bake EasyOCR models into the image (avoids cold-start downloads)
+ENV HOME=/var/task
+RUN python - <<'PY'
+import easyocr
+easyocr.Reader(['en'], download_enabled=True)
+print("EasyOCR models downloaded into /var/task/.EasyOCR")
+PY
+
+# Copy your source
+# Ensure you have src/__init__.py (can be empty) to make it an importable package
+COPY src/ ./src
+
+# (optional) if you have other non-code files needed at runtime, copy them too
+# COPY assets/ ./assets
+
+# Add src to Python path so we can use 'app.handler'
+#ENV PYTHONPATH="/var/task/src:${PYTHONPATH}"
+
+# Your handler is defined in src/app.py as: handler = Mangum(app)
+# With PYTHONPATH set, we can keep it as 'app.handler'
+CMD ["src.app.handler"]
